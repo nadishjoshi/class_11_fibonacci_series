@@ -1,0 +1,17 @@
+n = int(input("Enter natural Number")) or 1
+def get_fibonacci(n):
+    # Handle edge cases for 0 or negative inputs
+    if n <= 0:
+        return []
+    
+    fib_list = []
+    a, b = 0, 1
+    
+    for _ in range(n):
+        fib_list.append(a)
+        a, b = b, a + b
+        
+    return fib_list
+
+# Example usage
+print(get_fibonacci(n))  # Output: n = 10 [0, 1, 1, 2, 3, 5, 8, 13, 21, 34]
